@@ -1,12 +1,7 @@
 # REPO: https://github.com/radCircle114514/clash-providers/
-# UPDATED: 2025-12-10
+# UPDATED: 2026-12-07
 payload:
-  # OpenAI
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,openai.com
-
-  # Anthropic
-  - DOMAIN-SUFFIX,anthropic.com
-  - DOMAIN-SUFFIX,claude.ai

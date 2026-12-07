@@ -1,0 +1,5 @@
+# REPO: https://github.com/radCircle114514/clash-providers/
+# UPDATED: 2026-12-07
+payload:
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai

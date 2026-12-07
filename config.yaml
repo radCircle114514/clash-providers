@@ -1,4 +1,5 @@
-AI: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/AI.yaml', path: ./Rules/AI, interval: 86400 }
+OpenAI: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/OpenAI.yaml', path: ./Rules/OpenAI, interval: 86400 }
+Claude: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Claude.yaml', path: ./Rules/Claude, interval: 86400 }
 Amazon: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Amazon.yaml', path: ./Rules/Amazon, interval: 86400 }
 Apple: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Apple.yaml', path: ./Rules/Apple, interval: 86400 }
 Banned: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Banned.yaml', path: ./Rules/Banned, interval: 86400 }

@@ -4,6 +4,9 @@ payload:
   # WhatsApp
   - DOMAIN-SUFFIX,whatsapp.com
   - DOMAIN-SUFFIX,whatsapp.net
+  - DOMAIN-SUFFIX,wa.me
+  - DOMAIN-SUFFIX,whatsapp.biz
+  - DOMAIN-SUFFIX,whatsappbrand.com
 
   # Meta Infrastructure
   - DOMAIN-SUFFIX,meta.com

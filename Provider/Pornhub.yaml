@@ -1,5 +1,5 @@
 # REPO: https://github.com/radCircle114514/clash-providers/
-# UPDATED: 2025-12-10
+# UPDATED: 2026-12-18
 payload:
   # General
   - DOMAIN-SUFFIX,pornhub.com
@@ -19,6 +19,7 @@ payload:
   # Hentai
   - DOMAIN-SUFFIX,e-hentai.org
   - DOMAIN-SUFFIX,nhentai.net
+  - DOMAIN-SUFFIX,nhentai.io
   - DOMAIN-SUFFIX,hitomi.la
   - DOMAIN-SUFFIX,rule34.xxx
   - DOMAIN-SUFFIX,danbooru.donmai.us

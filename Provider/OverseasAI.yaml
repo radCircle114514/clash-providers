@@ -1,0 +1,5 @@
+# REPO: https://github.com/radCircle114514/clash-providers/
+# UPDATED: 2026-12-20
+payload:
+  - DOMAIN-SUFFIX,opencode.ai
+  - DOMAIN-SUFFIX,perplexity.ai

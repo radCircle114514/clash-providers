@@ -1,5 +1,7 @@
 OpenAI: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/OpenAI.yaml', path: ./Rules/OpenAI, interval: 86400 }
 Claude: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Claude.yaml', path: ./Rules/Claude, interval: 86400 }
+OverseasAI: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/OverseasAI.yaml', path: ./Rules/OverseasAI, interval: 86400 }
+OverseasCloud: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/OverseasCloud.yaml', path: ./Rules/OverseasCloud, interval: 86400 }
 Amazon: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Amazon.yaml', path: ./Rules/Amazon, interval: 86400 }
 Apple: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Apple.yaml', path: ./Rules/Apple, interval: 86400 }
 Banned: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Banned.yaml', path: ./Rules/Banned, interval: 86400 }
@@ -8,6 +10,7 @@ Crypto: { type: http, behavior: classical, url: 'https://raw.githubusercontent.c
 Discord: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Discord.yaml', path: ./Rules/Discord, interval: 86400 }
 Domestic: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Domestic.yaml', path: ./Rules/Domestic, interval: 86400 }
 DomesticAI: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/DomesticAI.yaml', path: ./Rules/DomesticAI, interval: 86400 }
+DomesticCloud: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/DomesticCloud.yaml', path: ./Rules/DomesticCloud, interval: 86400 }
 DomesticForum: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/DomesticForum.yaml', path: ./Rules/DomesticForum, interval: 86400 }
 Facebook: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/Facebook.yaml', path: ./Rules/Facebook, interval: 86400 }
 GitHub: { type: http, behavior: classical, url: 'https://raw.githubusercontent.com/radCircle114514/clash-providers/master/Provider/GitHub.yaml', path: ./Rules/GitHub, interval: 86400 }

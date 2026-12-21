@@ -1,0 +1,46 @@
+# REPO: https://github.com/radCircle114514/clash-providers/
+# UPDATED: 2026-12-21
+payload:
+  # Amazon Web Services
+  - DOMAIN-SUFFIX,amazonaws.com
+  - DOMAIN-SUFFIX,aws.amazon.com
+  - DOMAIN-SUFFIX,awsstatic.com
+  - DOMAIN-SUFFIX,awsapps.com
+  # Oracle Cloud
+  - DOMAIN-SUFFIX,oraclecloud.com
+  - DOMAIN-SUFFIX,oraclecloudapps.com
+  - DOMAIN-SUFFIX,oracle.com
+  # Cloudflare
+  - DOMAIN-SUFFIX,cloudflare.com
+  - DOMAIN-SUFFIX,cloudflare-dns.com
+  - DOMAIN-SUFFIX,cloudflarestorage.com
+  - DOMAIN-SUFFIX,cloudflarestream.com
+  - DOMAIN-SUFFIX,workers.dev
+  - DOMAIN-SUFFIX,pages.dev
+  - DOMAIN-SUFFIX,r2.dev
+  - DOMAIN-SUFFIX,trycloudflare.com
+  # Microsoft Azure
+  - DOMAIN-SUFFIX,azure.com
+  - DOMAIN-SUFFIX,azure.net
+  - DOMAIN-SUFFIX,azureedge.net
+  - DOMAIN-SUFFIX,azurewebsites.net
+  - DOMAIN-SUFFIX,azure-api.net
+  - DOMAIN-SUFFIX,azurefd.net
+  - DOMAIN-SUFFIX,azurecontainer.io
+  - DOMAIN-SUFFIX,azurecr.io
+  - DOMAIN-SUFFIX,database.windows.net
+  - DOMAIN-SUFFIX,servicebus.windows.net
+  - DOMAIN-SUFFIX,core.windows.net
+  # Google Cloud
+  - DOMAIN-SUFFIX,cloud.google.com
+  - DOMAIN-SUFFIX,googlecloud.com
+  - DOMAIN-SUFFIX,gcr.io
+  - DOMAIN-SUFFIX,pkg.dev
+  - DOMAIN-SUFFIX,run.app
+  - DOMAIN-SUFFIX,cloudfunctions.net
+  - DOMAIN-SUFFIX,appspot.com
+  - DOMAIN-SUFFIX,storage.googleapis.com
+  - DOMAIN-SUFFIX,cloudbuild.googleapis.com
+  # DigitalOcean
+  - DOMAIN-SUFFIX,digitalocean.com
+  - DOMAIN-SUFFIX,digitaloceanspaces.com
